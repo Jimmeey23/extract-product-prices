@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/health/route": "app/api/health/route.js",
+  "/api/products/[id]/route": "app/api/products/[id]/route.js",
+  "/api/products/export/route": "app/api/products/export/route.js",
+  "/api/products/route": "app/api/products/route.js",
+  "/api/shortlist/[id]/route": "app/api/shortlist/[id]/route.js",
+  "/api/shortlist/route": "app/api/shortlist/route.js",
+  "/api/sync/route": "app/api/sync/route.js",
+  "/page": "app/page.js"
+}

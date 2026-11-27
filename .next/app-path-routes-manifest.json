@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/health/route": "/api/health",
+  "/api/products/[id]/route": "/api/products/[id]",
+  "/api/products/export/route": "/api/products/export",
+  "/api/products/route": "/api/products",
+  "/api/shortlist/[id]/route": "/api/shortlist/[id]",
+  "/api/shortlist/route": "/api/shortlist",
+  "/api/sync/route": "/api/sync",
+  "/page": "/"
+}

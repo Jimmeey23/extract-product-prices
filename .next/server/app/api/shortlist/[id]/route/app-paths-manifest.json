@@ -1,0 +1,3 @@
+{
+  "/api/shortlist/[id]/route": "app/api/shortlist/[id]/route.js"
+}
